@@ -1,0 +1,164 @@
+/* Darker base background with tech vibes */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background: #121821; /* very dark navy/black */
+  color: #cfd8dc; /* light gray-blue */
+}
+
+/* Header with deep blue and subtle shadow */
+header {
+  background: #0d47a1; /* rich dark blue */
+  color: #e1f5fe; /* very light blue */
+  padding: 1em;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 77, 255, 0.6);
+}
+
+/* Nav with techy accent color */
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  color: #81d4fa; /* bright cyan */
+  text-decoration: none;
+  font-weight: 600;
+  font-family: 'Consolas', 'Courier New', monospace;
+  transition: color 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus,
+nav a.active {
+  color: #00e676; /* neon green */
+  text-decoration: underline;
+  text-shadow: 0 0 8px #00e676;
+}
+
+main {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 20px;
+  background: #1e293b; /* dark slate */
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 230, 118, 0.4);
+}
+
+h1, h2 {
+  font-family: 'Consolas', monospace;
+  color: #00e676; /* neon green */
+  text-shadow: 0 0 5px #00e676;
+  text-align: center;
+}
+
+section {
+  padding: 1rem;
+  background-color: #273449; /* slightly lighter dark */
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  box-shadow: inset 0 0 5px #00e67633;
+}
+
+/* Links */
+a.download-link {
+  background-color: #00e676;
+  color: #121821;
+  font-weight: bold;
+  padding: 10px 15px;
+  border-radius: 5px;
+  display: inline-block;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a.download-link:hover,
+a.download-link:focus {
+  background-color: #00b24b;
+  color: #e1f5fe;
+  box-shadow: 0 0 10px #00e676;
+}
+
+/* Form inputs */
+form input,
+form textarea {
+  background-color: #1e293b;
+  border: 1px solid #00e676;
+  color: #cfd8dc;
+  font-family: 'Courier New', monospace;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: 2px solid #00e676;
+  background-color: #273449;
+  color: #e1f5fe;
+}
+
+/* Buttons */
+form button {
+  background-color: #00e676;
+  color: #121821;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 700;
+  font-family: 'Consolas', monospace;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover,
+form button:focus {
+  background-color: #00b24b;
+  box-shadow: 0 0 8px #00e676;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  main {
+    padding: 10px;
+  }
+}
+.skill-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 0; /* Remove all flexbox gap */
+  margin-bottom: 15px;
+}
+
+.skill-text {
+  flex: 0 1 auto; /* Stop it from pushing the image away */
+  margin: 0;
+  margin-right: 8px; /* Small manual space */
+}
+
+.skill-text ul {
+  margin: 4px 0 0 16px;
+  padding: 0;
+}
+
+.skill-image img {
+  max-width: 180px; 
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+  .skill-image img {
+    max-width: 250px; 
+  }
+}
+
